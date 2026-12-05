@@ -1,0 +1,10 @@
+{
+  "name": "inference-multi-model-sequence-router-validator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "验证多模型序列路由、状态隔离和回退（纯模拟，不调用真实模型）",
+  "scripts": {
+    "test": "node --test"
+  }
+}
